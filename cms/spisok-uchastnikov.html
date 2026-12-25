@@ -1,0 +1,722 @@
+<!-- Рождественская ярмарка 2027 — список участников (вставка в контентную область CMS: /ru/events/rozhdestvo/spisok-uchastnikov/) -->
+<style>
+@font-face{font-family:"RZH Appetite";src:url(https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/fonts/Appetite.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"RZH Gotham";src:url(https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/fonts/gothampro.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"RZH Gotham";src:url(https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/fonts/gothampro_medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"RZH Gotham";src:url(https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/fonts/gothampro_bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+.rzh{--sky:#2d6fb6;--sky-light:#4a8fd0;--deep:#123f7c;--night:#0b2a57;--gold:#f6b941;--gold-light:#ffe39a;--berry:#c3172b;--berry-dark:#8e0d1d;--cream:#fbefcd;--cream-2:#fff8e6;--snow:#f3f8fd;--ink:#15253f;--muted:#4c5d78;--line:#d6e2ef;
+  --rzh-star:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cpath d='M0-10L1.6-2.6 7-7 2.6-1.6 10 0 2.6 1.6 7 7 1.6 2.6 0 10-1.6 2.6-7 7-2.6 1.6-10 0-2.6-1.6-7-7-1.6-2.6z'/%3E%3C/svg%3E");
+  container:rzh/inline-size;max-width:1100px;margin:0 auto;font-family:"RZH Gotham",Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:var(--ink);-webkit-font-smoothing:antialiased}
+.rzh :where(*),.rzh :where(*):before,.rzh :where(*):after{box-sizing:border-box}
+.rzh :where(h1,h2,h3,p,ul,ol,dl,dd,figure,table,th,td,button,input){margin:0;padding:0}
+.rzh :where(ul){list-style:none}
+.rzh :where(h1,h2,h3){font-family:inherit;font-weight:700;line-height:1.2;color:inherit;letter-spacing:normal}
+.rzh :where(img){display:block;max-width:100%;height:auto;border:0}
+.rzh :where(a){color:var(--sky);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.rzh :where(a):hover{color:var(--berry)}
+.rzh :where(button,input){font:inherit;color:inherit;background:none;border:0}
+.rzh :where(button){cursor:pointer}
+.rzh a:focus-visible,.rzh button:focus-visible,.rzh input:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.rzh .rzh-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rzh .rzh-hidden{display:none!important}
+
+/* ---------- Общие элементы ---------- */
+.rzh-section{margin:56px 0 0;scroll-margin-top:110px}
+.rzh-eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--berry)}
+.rzh-eyebrow:before{content:"";width:14px;height:14px;flex:none;background:currentColor;-webkit-mask:var(--rzh-star) center/contain no-repeat;mask:var(--rzh-star) center/contain no-repeat}
+.rzh-h2{font-family:"RZH Appetite",Georgia,serif;font-weight:400;font-size:clamp(28px,4vw,42px);line-height:1.08;text-transform:uppercase;letter-spacing:.01em;color:var(--deep);text-wrap:balance}
+.rzh-h2:after{content:"";display:block;width:110px;height:3px;margin-top:14px;border-radius:2px;background:linear-gradient(90deg,var(--gold),#e48d1f)}
+.rzh-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 22px;border-radius:999px;border:2px solid transparent;font:700 15px/1.2 "RZH Gotham",Arial,sans-serif;letter-spacing:.02em;text-decoration:none!important;cursor:pointer;transition:transform .16s ease,background-color .16s ease,color .16s ease,box-shadow .16s ease,border-color .16s ease}
+.rzh-btn:active{transform:scale(.97)}
+.rzh-btn--red{background:var(--berry);color:#fff!important;box-shadow:0 6px 18px rgba(142,13,29,.28)}
+.rzh-btn--red:hover{background:var(--berry-dark)}
+.rzh-btn--line{border-color:var(--deep);color:var(--deep)!important;background:#fff}
+.rzh-btn--line:hover{background:var(--deep);color:#fff!important}
+.rzh-btn--gold{background:var(--gold);color:var(--night)!important;box-shadow:0 6px 18px rgba(8,22,45,.25)}
+.rzh-btn--gold:hover{background:#ffc95c;color:var(--night)!important}
+.rzh-btn svg{width:18px;height:18px;flex:none}
+
+/* ---------- 1. Компактное праздничное хиро ---------- */
+.rzh-subhero{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;color:#fff;
+  background:radial-gradient(ellipse 65% 75% at 22% 20%,#4b93d6 0%,rgba(75,147,214,0) 70%),linear-gradient(155deg,#2b66ab 0%,#1d5a9f 55%,#123f7c 100%)}
+.rzh-subhero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.42;mix-blend-mode:multiply;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .1 0 0 0 0 .25 0 0 0 0 .5 0 0 0 1.3 -.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.rzh-subhero-stage{position:relative;padding:30px 180px 38px 40px;z-index:2}
+.rzh-subhero-garland{position:absolute;right:-34px;top:-80px;z-index:1;width:230px;max-width:none;opacity:.92;pointer-events:none;user-select:none;filter:drop-shadow(0 10px 18px rgba(6,30,66,.32))}
+.rzh-snow{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none}
+.rzh-snow i{position:absolute;top:-12px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);filter:blur(.4px);animation:rzh-fall var(--d) linear var(--w) infinite}
+@keyframes rzh-fall{to{transform:translate3d(var(--dx),380px,0)}}
+
+.rzh-subhero-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:20px}
+.rzh-back{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff!important;font-size:13.5px;font-weight:700;text-decoration:none!important;transition:background-color .15s ease,border-color .15s ease}
+.rzh-back:hover{background:rgba(255,255,255,.24);border-color:rgba(255,255,255,.5);color:#fff!important}
+.rzh-subhero-meta{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-light)}
+.rzh-h1{font-family:"RZH Appetite",Georgia,serif;font-weight:400;font-size:clamp(34px,5vw,56px);line-height:1.05;text-transform:uppercase;letter-spacing:.01em;color:#fff;text-shadow:0 3px 14px rgba(6,24,58,.3)}
+.rzh-h1:after{content:"";display:block;width:130px;height:4px;margin-top:14px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--gold-light))}
+.rzh-subhero-lead{margin-top:16px;max-width:44em;font-size:clamp(15.5px,1.5vw,17.5px);line-height:1.55;color:#e6f1fc}
+
+/* кремовая плашка под хиро */
+.rzh-subbar{position:relative;z-index:4;display:grid;grid-template-columns:auto 1fr 1.2fr auto;align-items:center;background:var(--cream);color:var(--deep)}
+.rzh-subbar:before{content:"";position:absolute;left:0;right:0;top:-9px;height:10px;background:radial-gradient(circle at 9px 10px,var(--cream) 8.5px,transparent 9px) 0 0/18px 10px repeat-x}
+.rzh-subbar-cell{padding:16px 22px;border-left:1px solid rgba(18,63,124,.15);line-height:1.32}
+.rzh-subbar-cell:first-child{border-left:0;padding-left:32px}
+.rzh-subbar-num{display:flex;align-items:center;gap:10px}
+.rzh-subbar-num b{font-family:"RZH Appetite",Georgia,serif;font-weight:400;font-size:38px;line-height:.95;color:var(--berry)}
+.rzh-subbar-num span{font-size:13px;font-weight:700;line-height:1.25;color:var(--deep)}
+.rzh-subbar-cell small{display:block;margin-bottom:2px;font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--berry)}
+.rzh-subbar-cell strong{font-weight:700;font-size:15px}
+.rzh-subbar-cta{padding:14px 24px 14px 14px;border-left:1px solid rgba(18,63,124,.15)}
+.rzh-subbar-cta .rzh-btn{white-space:nowrap;min-height:50px;padding:12px 22px}
+
+/* ---------- 2. Панель поиска и фильтров ---------- */
+.rzh-toolbar{margin-top:28px;padding:24px 26px 22px;border-radius:20px;background:var(--cream-2);border:1px solid #efdcaa;box-shadow:0 10px 28px rgba(110,80,10,.06)}
+.rzh-search-wrap{position:relative;display:flex;align-items:center}
+.rzh-search-ico{position:absolute;left:16px;width:20px;height:20px;color:var(--sky);pointer-events:none}
+.rzh-search{width:100%;height:52px;padding:0 48px 0 46px!important;border-radius:14px!important;border:2px solid #d4dfec!important;background:#fff!important;color:var(--ink)!important;font-family:"RZH Gotham",Arial,sans-serif!important;font-size:16px!important;line-height:1.3!important;transition:border-color .15s ease,box-shadow .15s ease}
+.rzh-search::placeholder{color:#7888a0}
+.rzh-search:focus{outline:none;border-color:var(--sky)!important;box-shadow:0 0 0 3px rgba(45,111,182,.18)}
+.rzh-search::-webkit-search-cancel-button{display:none}
+.rzh-search-clear{position:absolute;right:10px;display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;color:var(--muted);font-size:22px;line-height:1;background:transparent;transition:background-color .15s,color .15s}
+.rzh-search-clear:hover{background:#eef3f9;color:var(--berry)}
+
+.rzh-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.rzh-chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid #d6dfeb;background:#fff;color:var(--deep);font-size:13.5px;font-weight:500;line-height:1.25;transition:background-color .15s,border-color .15s,color .15s}
+.rzh-chip:hover{background:#eef5fc;border-color:var(--sky-light);color:var(--deep)}
+.rzh-chip.is-active{background:var(--deep);border-color:var(--deep);color:#fff;font-weight:700}
+.rzh-chip-cnt{display:inline-flex;align-items:center;justify-content:center;padding:1px 7px;border-radius:999px;background:#edf3fa;color:var(--muted);font-size:12px;font-weight:700}
+.rzh-chip.is-active .rzh-chip-cnt{background:rgba(255,255,255,.22);color:#fff}
+
+.rzh-meta-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin-top:16px;padding-top:14px;border-top:1px solid #ece0bc}
+.rzh-count{font-size:14px;color:var(--muted)}
+.rzh-count b{color:var(--deep);font-weight:700}
+.rzh-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.rzh-toggle{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid #dcc072;background:#fffdf4;color:#7d4e00;font-size:13px;font-weight:700;line-height:1.2;transition:background-color .15s,border-color .15s,color .15s}
+.rzh-toggle:hover{background:var(--cream)}
+.rzh-toggle[aria-pressed="true"]{background:#8a5600;border-color:#8a5600;color:#fff}
+.rzh-toggle[aria-pressed="true"] .rzh-chip-cnt{background:rgba(255,255,255,.22);color:#fff}
+.rzh-toggle .rzh-chip-cnt{background:#f7e4b2;color:#7d4e00}
+
+.rzh-sort{display:inline-flex;padding:3px;border-radius:999px;background:#eef3f9;border:1px solid #d6e2ef}
+.rzh-sort button{padding:6px 13px;border-radius:999px;font-size:13px;font-weight:500;color:var(--muted);line-height:1.2;transition:background-color .15s,color .15s}
+.rzh-sort button[aria-pressed="true"]{background:#fff;color:var(--deep);font-weight:700;box-shadow:0 2px 6px rgba(18,63,124,.12)}
+.rzh-reset{padding:7px 12px;border-radius:999px;font-size:13px;font-weight:700;color:var(--berry);text-decoration:underline;text-underline-offset:3px}
+.rzh-reset:hover{background:#fff0f2}
+
+/* ---------- 3. Каталог участников ---------- */
+.rzh-dir{margin-top:20px;border-radius:20px;background:#fff;border:1px solid var(--line);overflow:hidden;box-shadow:0 10px 28px rgba(18,63,124,.06)}
+.rzh-table{width:100%;border-collapse:collapse;table-layout:fixed}
+.rzh-table thead th{padding:14px 16px;text-align:left;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#fff;background:var(--deep);border-bottom:3px solid var(--gold)}
+.rzh-table .col-num{width:54px;text-align:center}
+.rzh-table .col-name{width:28%}
+.rzh-table .col-act{width:30%}
+.rzh-table .col-city{width:22%}
+.rzh-table .col-stand{width:140px;text-align:right}
+.rzh-table tbody tr{border-bottom:1px solid #e7eff7;transition:background-color .12s ease}
+.rzh-table tbody tr:last-child{border-bottom:0}
+.rzh-table tbody tr:nth-child(even){background:#fbfdff}
+.rzh-table tbody tr:hover{background:#f0f6fd}
+.rzh-table td{padding:14px 16px;vertical-align:middle;font-size:14.5px;line-height:1.4;overflow-wrap:anywhere}
+.rzh-td-num{text-align:center;font-size:13px;color:#7888a0;font-variant-numeric:tabular-nums}
+.rzh-td-name{font-weight:700;color:var(--ink)}
+.rzh-td-act{color:#2d405c}
+.rzh-td-city{color:var(--muted);font-size:14px}
+.rzh-td-stand{text-align:right;white-space:nowrap}
+
+.rzh-stand-wrap{display:inline-flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:5px}
+.rzh-stand{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:8px;background:#e8f1fb;border:1px solid #bfd5ee;color:var(--deep);font-size:13.5px;font-weight:700;line-height:1.2;white-space:nowrap;transition:background-color .14s,border-color .14s,color .14s}
+button.rzh-stand:hover{background:var(--deep);border-color:var(--deep);color:#fff}
+.rzh-stand--street{background:#fbefcd;border-color:#e6c873;color:#7d4e00;cursor:default}
+.rzh-stand-tag{display:inline-flex;padding:4px 8px;border-radius:7px;background:#fbefcd;border:1px solid #e6c873;color:#7d4e00;font-size:12px;font-weight:700;line-height:1.15}
+.rzh mark{padding:0 2px;border-radius:3px;background:#ffe39a;color:var(--ink)}
+
+.rzh-empty{padding:48px 24px;text-align:center;background:#fff}
+.rzh-empty p{margin:0 auto 18px;max-width:28em;font-size:16px;color:var(--muted)}
+.rzh-empty b{display:block;margin-bottom:8px;font-family:"RZH Appetite",Georgia,serif;font-weight:400;font-size:26px;color:var(--deep)}
+
+.rzh-dir-note{margin-top:16px;padding:14px 18px;border-radius:14px;background:var(--snow);border:1px solid var(--line);font-size:14px;color:var(--muted);line-height:1.45}
+
+/* ---------- 4. Схема павильона ---------- */
+.rzh-plan-card{margin-top:20px;padding:16px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 16px 38px rgba(18,63,124,.1)}
+.rzh-plan-link{position:relative;display:block;border-radius:14px;overflow:hidden;background:#f8fbff;border:1px solid #e2eaf4}
+.rzh-plan-link img{width:100%;height:auto;display:block;transition:transform .35s ease}
+.rzh-plan-link:hover img{transform:scale(1.015)}
+.rzh-plan-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;padding:4px 4px 2px}
+.rzh-plan-legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:var(--muted)}
+.rzh-plan-legend span{display:inline-flex;align-items:center;gap:7px}
+.rzh-plan-dot{width:12px;height:12px;border-radius:3px;flex:none}
+.rzh-plan-dot--pav{background:#e8f1fb;border:1px solid #2d6fb6}
+.rzh-plan-dot--str{background:#fbefcd;border:1px solid #c99722}
+.rzh-plan-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rzh-plan-ext{font-size:14px;font-weight:700;color:var(--sky);white-space:nowrap}
+
+/* лайтбокс схемы */
+.rzh-lightbox{width:min(1260px,95vw);max-width:none;max-height:94vh;margin:auto;padding:0;border:0;border-radius:16px;background:#0b1a33;color:#fff;overflow:hidden;box-shadow:0 24px 60px rgba(5,14,30,.55)}
+.rzh-lightbox::backdrop{background:rgba(5,14,30,.86)}
+.rzh-lightbox-stage{max-height:80vh;overflow:auto;background:#fff;padding:10px}
+.rzh-lightbox-stage img{display:block;width:100%;height:auto;margin:0 auto}
+.rzh-lightbox-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 14px 12px 18px;font:14px/1.3 "RZH Gotham",Arial,sans-serif;background:#0b1a33;color:#fff}
+.rzh-lightbox-bar span{flex:1;min-width:160px}
+.rzh-lightbox-bar a{color:var(--gold-light);font-weight:700;white-space:nowrap;text-decoration:underline}
+.rzh-lightbox button{width:42px;height:42px;flex:none;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:24px;line-height:1;cursor:pointer}
+.rzh-lightbox button:hover{background:rgba(255,255,255,.28)}
+
+/* ---------- 5. Нижний блок навигации ---------- */
+.rzh-list-foot{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 30px;padding:38px 36px 32px;border-radius:22px;background:var(--cream-2);border:1px solid #efdcaa}
+.rzh-list-foot:before{content:"";position:absolute;left:28px;right:28px;top:0;height:12px;background:radial-gradient(circle at 8px 0,transparent 5px,var(--berry) 5.5px,var(--berry) 8px,transparent 8.5px) 0 0/16px 12px repeat-x;opacity:.9}
+.rzh-list-foot h3{margin:0 0 6px;font-family:"RZH Appetite",Georgia,serif;font-weight:400;font-size:clamp(24px,3vw,32px);line-height:1.1;text-transform:uppercase;color:var(--deep)}
+.rzh-list-foot p{font-size:15px;color:var(--muted)}
+.rzh-list-foot-actions{display:flex;flex-wrap:wrap;gap:10px}
+
+/* ---------- Адаптив ---------- */
+@container rzh (max-width:960px){
+  .rzh-subhero-stage{padding:26px 120px 32px 28px}
+  .rzh-subhero-garland{width:170px;right:-40px;top:-64px}
+  .rzh-subbar{grid-template-columns:1fr 1fr}
+  .rzh-subbar-cell:first-child{padding-left:22px}
+  .rzh-subbar-cell:nth-child(3){border-left:0;border-top:1px solid rgba(18,63,124,.15)}
+  .rzh-subbar-cta{border-top:1px solid rgba(18,63,124,.15);padding:14px 20px}
+  .rzh-subbar-cta .rzh-btn{width:100%}
+}
+@container rzh (max-width:760px){
+  .rzh-toolbar{padding:18px 16px}
+  .rzh-dir{background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible}
+  .rzh-table,.rzh-table tbody{display:block;width:100%}
+  .rzh-table thead{display:none}
+  .rzh-table tbody{display:grid;gap:10px}
+  .rzh-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name stand" "act act" "city city";gap:6px 12px;padding:14px 16px;border-radius:14px;background:#fff!important;border:1px solid var(--line);box-shadow:0 4px 12px rgba(18,63,124,.04)}
+  .rzh-table td{display:block;padding:0;border:0;text-align:left!important;white-space:normal}
+  .rzh-td-num{display:none!important}
+  .rzh-td-name{grid-area:name;font-size:15.5px;line-height:1.3}
+  .rzh-td-stand{grid-area:stand;align-self:start}
+  .rzh-stand-wrap{justify-content:flex-end}
+  .rzh-td-act{grid-area:act;font-size:14px;color:#2d405c}
+  .rzh-table td.rzh-td-city{grid-area:city;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+  .rzh-td-city:before{content:"";width:13px;height:13px;flex:none;background:var(--sky);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z'/%3E%3C/svg%3E") center/contain no-repeat}
+  .rzh-empty{border-radius:16px;border:1px solid var(--line)}
+}
+@container rzh (max-width:620px){
+  .rzh-section{margin-top:44px}
+  .rzh-subhero{border-radius:16px}
+  .rzh-subhero-stage{padding:22px 18px 28px}
+  .rzh-subhero-garland{width:115px;right:-34px;top:-42px;opacity:.55}
+  .rzh-subbar{grid-template-columns:1fr}
+  .rzh-subbar-cell,.rzh-subbar-cta{border-left:0!important;border-top:1px solid rgba(18,63,124,.15);padding:14px 18px}
+  .rzh-subbar-cell:first-child{border-top:0;padding-left:18px}
+  .rzh-search{font-size:15px!important;height:48px}
+  .rzh-chips{gap:6px}
+  .rzh-chip{font-size:13px;padding:7px 11px}
+  .rzh-meta-bar{flex-direction:column;align-items:stretch}
+  .rzh-controls{justify-content:space-between}
+  .rzh-plan-card{padding:10px;border-radius:16px}
+  .rzh-plan-actions{width:100%}
+  .rzh-plan-actions .rzh-btn{width:100%}
+  .rzh-list-foot{padding:32px 20px 24px;border-radius:16px}
+  .rzh-list-foot-actions{width:100%}
+  .rzh-list-foot-actions .rzh-btn{width:100%}
+}
+
+@media (prefers-reduced-motion:reduce){
+  .rzh-snow{display:none}
+  .rzh *{transition:none!important}
+}
+
+/* ---------- Ширина: шире «колодца» на ПК, во всю ширину на мобильном ---------- */
+@media (min-width:1200px){
+  .well:has(#rzh-list){margin-inline:min(0px,max(calc(50% - 680px),calc(50% - 50vw + 32px)))}
+  #rzh-list.rzh{max-width:1320px}
+}
+@media (max-width:767px){
+  .container > .well:has(#rzh-list){margin-inline:-15px;padding-inline:0;border-inline-width:0;border-radius:0}
+  #rzh-list.rzh{width:100%;max-width:none;margin-inline:0;padding-inline:14px;overflow-x:clip}
+  .rzh .rzh-subhero,.rzh .rzh-list-foot{margin-inline:-14px;border-radius:0;border-left:0;border-right:0}
+  .rzh .rzh-list-foot:before{left:14px;right:14px}
+}
+</style>
+
+<div class="rzh rzh-list-page" id="rzh-list">
+
+  <!-- 1. Праздничная шапка страницы -->
+  <div role="region" class="rzh-subhero" aria-labelledby="rzh-list-title">
+    <img class="rzh-subhero-garland" src="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/garland-right.webp" alt="" width="680" height="1717" fetchpriority="high">
+    <div class="rzh-snow" aria-hidden="true"></div>
+    <div class="rzh-subhero-stage">
+      <div class="rzh-subhero-top">
+        <a class="rzh-back" href="/ru/events/rozhdestvo/">← На главную ярмарки</a>
+        <span class="rzh-subhero-meta">13–18 января 2027 · ДонЭкспоцентр</span>
+      </div>
+      <h1 class="rzh-h1" id="rzh-list-title">Список участников</h1>
+      <p class="rzh-subhero-lead">Компании, мастерские и фермерские хозяйства со всей России и зарубежья. Найдите нужные товары, проверьте номер стенда и посмотрите расположение на схеме павильона.</p>
+    </div>
+    <div class="rzh-subbar">
+      <div class="rzh-subbar-cell">
+        <div class="rzh-subbar-num"><b>144</b><span>участника<br>в каталоге</span></div>
+      </div>
+      <div class="rzh-subbar-cell">
+        <small>Размещение</small>
+        <strong>Ряды А–К и улица</strong><br>павильон и уличная площадка
+      </div>
+      <div class="rzh-subbar-cell">
+        <small>Время работы · Вход свободный 0+</small>
+        <strong>13–17 янв: 10:00–19:00</strong><br><strong>18 янв: 10:00–16:00</strong>
+      </div>
+      <div class="rzh-subbar-cta">
+        <button type="button" class="rzh-btn rzh-btn--red" data-rzh-open-plan>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21 3 6"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+          Схема павильона
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Поиск и фильтры -->
+  <div role="region" class="rzh-toolbar" aria-label="Поиск и фильтрация участников">
+    <div class="rzh-search-wrap">
+      <svg class="rzh-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <label class="rzh-sr" for="rzh-search">Поиск участников</label>
+      <input id="rzh-search" class="rzh-search" type="search" placeholder="Поиск по названию, товару, городу или стенду (например: мёд, иконы, Й12)…" autocomplete="off">
+      <button type="button" class="rzh-search-clear rzh-hidden" id="rzh-search-clear" aria-label="Очистить поиск">×</button>
+    </div>
+
+    <div class="rzh-chips" id="rzh-chips" role="group" aria-label="Категории товаров">
+      <button type="button" class="rzh-chip is-active" data-cat="all" aria-pressed="true">Все участники <span class="rzh-chip-cnt">144</span></button>
+      <button type="button" class="rzh-chip" data-cat="veruyushchim" aria-pressed="false">Товары для верующих и иконы <span class="rzh-chip-cnt">44</span></button>
+      <button type="button" class="rzh-chip" data-cat="produkty" aria-pressed="false">Продукты, мёд и сладости <span class="rzh-chip-cnt">29</span></button>
+      <button type="button" class="rzh-chip" data-cat="odezhda" aria-pressed="false">Одежда, трикотаж и обувь <span class="rzh-chip-cnt">34</span></button>
+      <button type="button" class="rzh-chip" data-cat="aksessuary" aria-pressed="false">Сумки, платки и аксессуары <span class="rzh-chip-cnt">9</span></button>
+      <button type="button" class="rzh-chip" data-cat="ukrasheniya" aria-pressed="false">Украшения и ювелирные изделия <span class="rzh-chip-cnt">9</span></button>
+      <button type="button" class="rzh-chip" data-cat="zdorovye" aria-pressed="false">Красота и здоровье <span class="rzh-chip-cnt">15</span></button>
+      <button type="button" class="rzh-chip" data-cat="dom" aria-pressed="false">Дом, текстиль и сувениры <span class="rzh-chip-cnt">11</span></button>
+    </div>
+
+    <div class="rzh-meta-bar">
+      <div class="rzh-count" id="rzh-count" aria-live="polite">Показано <b>144</b> из <b>144</b> участников</div>
+      <div class="rzh-controls">
+        <button type="button" class="rzh-toggle" id="rzh-street-toggle" aria-pressed="false">
+          Уличные стенды <span class="rzh-chip-cnt">22</span>
+        </button>
+        <div class="rzh-sort" role="group" aria-label="Сортировка списка">
+          <button type="button" data-sort="alpha" aria-pressed="true">По алфавиту</button>
+          <button type="button" data-sort="stand" aria-pressed="false">По стенду</button>
+        </div>
+        <button type="button" class="rzh-reset rzh-hidden" id="rzh-reset">Сбросить</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Каталог участников -->
+  <div role="region" class="rzh-dir" aria-label="Таблица участников ярмарки">
+    <table class="rzh-table" id="rzh-table">
+      <caption class="rzh-sr">Участники выставки-ярмарки «Рождественская ярмарка» 2027</caption>
+      <thead>
+        <tr>
+          <th class="col-num" scope="col">№</th>
+          <th class="col-name" scope="col">Участник</th>
+          <th class="col-act" scope="col">Товары и направление</th>
+          <th class="col-city" scope="col">Город / регион</th>
+          <th class="col-stand" scope="col">Стенд</th>
+        </tr>
+      </thead>
+      <tbody id="rzh-tbody">
+        <tr><td class="rzh-td-num">1</td><td class="rzh-td-name">GALLATO</td><td class="rzh-td-act">Сумки</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й12</button></td></tr>
+        <tr><td class="rzh-td-num">2</td><td class="rzh-td-name">Абдуллаев Сулейман Абдулович</td><td class="rzh-td-act">Сладости, чай</td><td class="rzh-td-city">Республика Дагестан</td><td class="rzh-td-stand"><span class="rzh-stand-wrap"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З5</button><span class="rzh-stand-tag">улица</span></span></td></tr>
+        <tr><td class="rzh-td-num">3</td><td class="rzh-td-name">Алтайские кисели/ Вальтер И.</td><td class="rzh-td-act">Натуральные кисели, морсы</td><td class="rzh-td-city">Алтайский край, г. Бийск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж14</button></td></tr>
+        <tr><td class="rzh-td-num">4</td><td class="rzh-td-name">Анищенко Ольга Алексеевна</td><td class="rzh-td-act">Гобелены</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д14</button></td></tr>
+        <tr><td class="rzh-td-num">5</td><td class="rzh-td-name">Антонова Оксана Олеговна</td><td class="rzh-td-act">Кожаные сумки</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж3</button></td></tr>
+        <tr><td class="rzh-td-num">6</td><td class="rzh-td-name">Артемова Елена Ивановна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Нижегородская область, г. Дзержинский</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К8–К12</button></td></tr>
+        <tr><td class="rzh-td-num">7</td><td class="rzh-td-name">Арутюнян Нара Юрьевна</td><td class="rzh-td-act">Женское нижнее белье</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж20–Ж22</button></td></tr>
+        <tr><td class="rzh-td-num">8</td><td class="rzh-td-name">Асадулина Анна Яковлевна</td><td class="rzh-td-act">Кондитерские изделия</td><td class="rzh-td-city">Республика Беларусь</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">9</td><td class="rzh-td-name">Бекарюк Николай Владимирович</td><td class="rzh-td-act">Продукты пчеловодства</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д18</button></td></tr>
+        <tr><td class="rzh-td-num">10</td><td class="rzh-td-name">Благодатные уголки Мордовии</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Мордовия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б9, А11</button></td></tr>
+        <tr><td class="rzh-td-num">11</td><td class="rzh-td-name">Богомолов Максим</td><td class="rzh-td-act">Свечи</td><td class="rzh-td-city">Ростовская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж5</button></td></tr>
+        <tr><td class="rzh-td-num">12</td><td class="rzh-td-name">Бондарева Татьяна Александровна</td><td class="rzh-td-act">Текстиль</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">13</td><td class="rzh-td-name">Брянская область, село Любожичи</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Брянская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К7</button></td></tr>
+        <tr><td class="rzh-td-num">14</td><td class="rzh-td-name">Бугаева Галина Михайловна</td><td class="rzh-td-act">Головные уборы, платки, палантины</td><td class="rzh-td-city">Саратов</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И10</button></td></tr>
+        <tr><td class="rzh-td-num">15</td><td class="rzh-td-name">Вакин Самер</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Сирия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д7</button></td></tr>
+        <tr><td class="rzh-td-num">16</td><td class="rzh-td-name">Васильев Павел Николаевич/Ароматы тайги</td><td class="rzh-td-act">Грибы, ягоды</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><span class="rzh-stand-wrap"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З14</button><span class="rzh-stand-tag">улица</span></span></td></tr>
+        <tr><td class="rzh-td-num">17</td><td class="rzh-td-name">Васильева Светлана Сергеевна</td><td class="rzh-td-act">Дубовые иконы, товары для верующих</td><td class="rzh-td-city">Самара</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д2/1, А17</button></td></tr>
+        <tr><td class="rzh-td-num">18</td><td class="rzh-td-name">Велес Снежана Константиновна</td><td class="rzh-td-act">Греческая продукция</td><td class="rzh-td-city">Курск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж17</button></td></tr>
+        <tr><td class="rzh-td-num">19</td><td class="rzh-td-name">ВолгаТекс, ООО</td><td class="rzh-td-act">Трикотажные изделия</td><td class="rzh-td-city">Чувашская республика, г. Чебоксары</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">20</td><td class="rzh-td-name">Волгоградская область, г.Серафимович</td><td class="rzh-td-act">Товары для верующих, мази, продукты питания</td><td class="rzh-td-city">Волгоградская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И5</button></td></tr>
+        <tr><td class="rzh-td-num">21</td><td class="rzh-td-name">Волкова Мария</td><td class="rzh-td-act">Сувениры</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б16</button></td></tr>
+        <tr><td class="rzh-td-num">22</td><td class="rzh-td-name">Гаврилова Татьяна Евгеньевна</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Омск</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">23</td><td class="rzh-td-name">Генералова Надежда</td><td class="rzh-td-act">Сумки</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И4–И6</button></td></tr>
+        <tr><td class="rzh-td-num">24</td><td class="rzh-td-name">Гиржавская долина</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Молдова</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А15</button></td></tr>
+        <tr><td class="rzh-td-num">25</td><td class="rzh-td-name">Говорущенко Эдуард Александрович</td><td class="rzh-td-act">Иконы ручной работы</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б12</button></td></tr>
+        <tr><td class="rzh-td-num">26</td><td class="rzh-td-name">Гордеев А.Б.</td><td class="rzh-td-act">Зонты, женская одежда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й9, Й10</button></td></tr>
+        <tr><td class="rzh-td-num">27</td><td class="rzh-td-name">Грель И.О. ИП/ Дары леса</td><td class="rzh-td-act">Грибы, ягоды</td><td class="rzh-td-city">Тульская область</td><td class="rzh-td-stand"><span class="rzh-stand-wrap"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж11</button><span class="rzh-stand-tag">улица</span></span></td></tr>
+        <tr><td class="rzh-td-num">28</td><td class="rzh-td-name">Греческий дворик/ ИП Коваленко</td><td class="rzh-td-act">Греческая продукция, оливки</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й7</button></td></tr>
+        <tr><td class="rzh-td-num">29</td><td class="rzh-td-name">Гэндэнсурэн Мунхжаргал</td><td class="rzh-td-act">Монгольский трикотаж</td><td class="rzh-td-city">Республика Монголия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й15</button></td></tr>
+        <tr><td class="rzh-td-num">30</td><td class="rzh-td-name">Давыдова Светлана</td><td class="rzh-td-act">Зонты ZEST, сумки</td><td class="rzh-td-city">Московская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И23</button></td></tr>
+        <tr><td class="rzh-td-num">31</td><td class="rzh-td-name">Добромасло/Золотухин П.Ю.</td><td class="rzh-td-act">Сыродавленные масла</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж15</button></td></tr>
+        <tr><td class="rzh-td-num">32</td><td class="rzh-td-name">Желуденко Надежда</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З6</button></td></tr>
+        <tr><td class="rzh-td-num">33</td><td class="rzh-td-name">Жемчужина Сибири</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Омская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А12</button></td></tr>
+        <tr><td class="rzh-td-num">34</td><td class="rzh-td-name">Жимкласс</td><td class="rzh-td-act">Товары для здоровья</td><td class="rzh-td-city">Санкт-Петербург</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й13</button></td></tr>
+        <tr><td class="rzh-td-num">35</td><td class="rzh-td-name">Зеничева Ольга</td><td class="rzh-td-act">Кондитерские изделия</td><td class="rzh-td-city">Волгоградская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж24–Ж26</button></td></tr>
+        <tr><td class="rzh-td-num">36</td><td class="rzh-td-name">Иванова-Тюрина Светлана Васильевна</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Московская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б10</button></td></tr>
+        <tr><td class="rzh-td-num">37</td><td class="rzh-td-name">Иванченко Кристина Леонидовна</td><td class="rzh-td-act">Верхняя женская одежда</td><td class="rzh-td-city">Самара</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й8</button></td></tr>
+        <tr><td class="rzh-td-num">38</td><td class="rzh-td-name">Иконная лавка</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Ивановская область, с. Преображение</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А13</button></td></tr>
+        <tr><td class="rzh-td-num">39</td><td class="rzh-td-name">Илющенко Игорь</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Молдавия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К1</button></td></tr>
+        <tr><td class="rzh-td-num">40</td><td class="rzh-td-name">ИП Береза Богдан Александрович</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З20</button></td></tr>
+        <tr><td class="rzh-td-num">41</td><td class="rzh-td-name">ИП Валиев Виталий Борисович</td><td class="rzh-td-act">Орехи в шоколаде</td><td class="rzh-td-city">Ижевск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж13</button></td></tr>
+        <tr><td class="rzh-td-num">42</td><td class="rzh-td-name">ИП Паршуков Иван Вадимович</td><td class="rzh-td-act">Сладости, орехи в шоколаде</td><td class="rzh-td-city">Екатеринбург</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И11</button></td></tr>
+        <tr><td class="rzh-td-num">43</td><td class="rzh-td-name">ИП Руфуллаева Надежда</td><td class="rzh-td-act">Косметика Avon</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д16</button></td></tr>
+        <tr><td class="rzh-td-num">44</td><td class="rzh-td-name">ИП Черкасов Данила Степанович⁠</td><td class="rzh-td-act">Косметика, парфюмерия, очки</td><td class="rzh-td-city">Астрахань</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й20–К21</button></td></tr>
+        <tr><td class="rzh-td-num">45</td><td class="rzh-td-name">ИП Щербина Константин Владимирович</td><td class="rzh-td-act">Трикотаж</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И27</button></td></tr>
+        <tr><td class="rzh-td-num">46</td><td class="rzh-td-name">Казакова Анна Борисовна</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Нижний Новгород</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й2</button></td></tr>
+        <tr><td class="rzh-td-num">47</td><td class="rzh-td-name">Казанские традиции</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Казань</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И1</button></td></tr>
+        <tr><td class="rzh-td-num">48</td><td class="rzh-td-name">Ковалева Анна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Курск</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">49</td><td class="rzh-td-name">Ковалева Ольга Александровна</td><td class="rzh-td-act">Нижнее женское белье</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й11</button></td></tr>
+        <tr><td class="rzh-td-num">50</td><td class="rzh-td-name">Комбинат Оренбургских пуховых платков</td><td class="rzh-td-act">Пуховые изделия</td><td class="rzh-td-city">Оренбургская область, с. Нежинка</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й18–К19</button></td></tr>
+        <tr><td class="rzh-td-num">51</td><td class="rzh-td-name">Комов Иван</td><td class="rzh-td-act">Деликатесы из дичи</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К11</button></td></tr>
+        <tr><td class="rzh-td-num">52</td><td class="rzh-td-name">Коновалова Елена Григорьевна</td><td class="rzh-td-act">Бижутерия, ювелирные изделия</td><td class="rzh-td-city">Республика Крым, г. Симферополь</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б6</button></td></tr>
+        <tr><td class="rzh-td-num">53</td><td class="rzh-td-name">Королева Татьяна Анатольевна⁠</td><td class="rzh-td-act">Колбасная продукция</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">54</td><td class="rzh-td-name">Косова Анастасия</td><td class="rzh-td-act">Атоми</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д19</button></td></tr>
+        <tr><td class="rzh-td-num">55</td><td class="rzh-td-name">Косынкин Сергей Владимирович</td><td class="rzh-td-act">Производство деревянных игрушек, сувениров, керамика</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А6</button></td></tr>
+        <tr><td class="rzh-td-num">56</td><td class="rzh-td-name">Кощавцев Денис Васильевич</td><td class="rzh-td-act">Оптика</td><td class="rzh-td-city">Московская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж7</button></td></tr>
+        <tr><td class="rzh-td-num">57</td><td class="rzh-td-name">Красноярский край, г.Енисейск</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Красноярский край</td><td class="rzh-td-stand"><span class="rzh-stand-wrap"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б8, Г2</button><span class="rzh-stand-tag">улица</span></span></td></tr>
+        <tr><td class="rzh-td-num">58</td><td class="rzh-td-name">Крикунов Николай</td><td class="rzh-td-act">Сыры и халва</td><td class="rzh-td-city">Ростовская область, г. Новошахтинск</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">59</td><td class="rzh-td-name">Кубань. Тимошевск. Экопродукция</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В3–В5</button></td></tr>
+        <tr><td class="rzh-td-num">60</td><td class="rzh-td-name">Кузина Светлана Николаевна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З9</button></td></tr>
+        <tr><td class="rzh-td-num">61</td><td class="rzh-td-name">Кузнецова Ирина</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Нижегородская область, с. Дивеево</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж1</button></td></tr>
+        <tr><td class="rzh-td-num">62</td><td class="rzh-td-name">Кузнецова Татьяна Николаевна</td><td class="rzh-td-act">Рыба</td><td class="rzh-td-city">Ульяновск</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">63</td><td class="rzh-td-name">Кулаго Ольга Валерьевна</td><td class="rzh-td-act">Товары для здоровья</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З3</button></td></tr>
+        <tr><td class="rzh-td-num">64</td><td class="rzh-td-name">Курилов Петр Валерьевич</td><td class="rzh-td-act">Свечи</td><td class="rzh-td-city">Ростовская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А4–А5, Ж2–З1</button></td></tr>
+        <tr><td class="rzh-td-num">65</td><td class="rzh-td-name">Лавка здоровья</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж9</button></td></tr>
+        <tr><td class="rzh-td-num">66</td><td class="rzh-td-name">Лакомкина Ольга Владимировна</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Ивановская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б2</button></td></tr>
+        <tr><td class="rzh-td-num">67</td><td class="rzh-td-name">Лащенова Александра</td><td class="rzh-td-act">Ювелирные изделия</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д8/1</button></td></tr>
+        <tr><td class="rzh-td-num">68</td><td class="rzh-td-name">Лесакова Людмила Ивановна</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Владимирская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А14</button></td></tr>
+        <tr><td class="rzh-td-num">69</td><td class="rzh-td-name">Лобода Алина Ивановна</td><td class="rzh-td-act">Лечебные настойки, бальзамы</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж16</button></td></tr>
+        <tr><td class="rzh-td-num">70</td><td class="rzh-td-name">Луганск, с.Хорошее. Травяные настойки</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">ЛНР, г. Луганск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К2</button></td></tr>
+        <tr><td class="rzh-td-num">71</td><td class="rzh-td-name">Лукич Наталья Анатольевна</td><td class="rzh-td-act">Текстиль для дома</td><td class="rzh-td-city">Московская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж28</button></td></tr>
+        <tr><td class="rzh-td-num">72</td><td class="rzh-td-name">Лумбоцыренова Булгун Максимовна</td><td class="rzh-td-act">Монгольский трикотаж</td><td class="rzh-td-city">Бурятия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З17</button></td></tr>
+        <tr><td class="rzh-td-num">73</td><td class="rzh-td-name">Лысенко Ирина Валентиновна, ИП</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Чебоксары</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З22–И19</button></td></tr>
+        <tr><td class="rzh-td-num">74</td><td class="rzh-td-name">Марценюк Олег</td><td class="rzh-td-act">Производство передвижных звонниц</td><td class="rzh-td-city">Краснодарский край, г. Ейск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й1</button></td></tr>
+        <tr><td class="rzh-td-num">75</td><td class="rzh-td-name">Мастерская ЗаСТОЛье / Ольховатова Любовь</td><td class="rzh-td-act">Товары для дома</td><td class="rzh-td-city">Ростовская область, г. Гуково</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж10</button></td></tr>
+        <tr><td class="rzh-td-num">76</td><td class="rzh-td-name">Матушккины подарки</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Ульяновская область, пос. Красный Гуляй</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А7</button></td></tr>
+        <tr><td class="rzh-td-num">77</td><td class="rzh-td-name">Мирошникова Светлана Александровна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Саратов</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И16–И18</button></td></tr>
+        <tr><td class="rzh-td-num">78</td><td class="rzh-td-name">Михальченко Евгений</td><td class="rzh-td-act">Бижутерия</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д6</button></td></tr>
+        <tr><td class="rzh-td-num">79</td><td class="rzh-td-name">Михеева Надежда Кимовна</td><td class="rzh-td-act">Украшения ручной работы</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В11</button></td></tr>
+        <tr><td class="rzh-td-num">80</td><td class="rzh-td-name">Моисеева Елена</td><td class="rzh-td-act">Женское нижнее белье</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И8</button></td></tr>
+        <tr><td class="rzh-td-num">81</td><td class="rzh-td-name">Монастырская аптека</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Екатеринбург</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И9</button></td></tr>
+        <tr><td class="rzh-td-num">82</td><td class="rzh-td-name">Мордовия, с.Левжа</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Мордовия, с. Левжа</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А9</button></td></tr>
+        <tr><td class="rzh-td-num">83</td><td class="rzh-td-name">Морозов Константин</td><td class="rzh-td-act">Орехи в шоколаде</td><td class="rzh-td-city">Пермь</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К18</button></td></tr>
+        <tr><td class="rzh-td-num">84</td><td class="rzh-td-name">Мрачко Анна</td><td class="rzh-td-act">Продукты пчеловодства, мед</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И12</button></td></tr>
+        <tr><td class="rzh-td-num">85</td><td class="rzh-td-name">Мужецкая Наталья Михайловна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Волгоградская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К22, К25</button></td></tr>
+        <tr><td class="rzh-td-num">86</td><td class="rzh-td-name">Муром, Жеглова В.И.</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Владимирская область, г. Муром</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В1</button></td></tr>
+        <tr><td class="rzh-td-num">87</td><td class="rzh-td-name">Мыловарня «Традиция»</td><td class="rzh-td-act">Производство натуральной косметики</td><td class="rzh-td-city">Костромская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З7</button></td></tr>
+        <tr><td class="rzh-td-num">88</td><td class="rzh-td-name">Мясников Павел Эдуардович</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Саратов</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А3</button></td></tr>
+        <tr><td class="rzh-td-num">89</td><td class="rzh-td-name">Невская оптика</td><td class="rzh-td-act">Оптика, очки</td><td class="rzh-td-city">Санкт-Петербруг</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З11</button></td></tr>
+        <tr><td class="rzh-td-num">90</td><td class="rzh-td-name">Несмиян Лариса</td><td class="rzh-td-act">Верхняя женская одежда</td><td class="rzh-td-city">Москвская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д14/1</button></td></tr>
+        <tr><td class="rzh-td-num">91</td><td class="rzh-td-name">Обаськина Лариса Аркадьевна</td><td class="rzh-td-act">Нижнее женское белье</td><td class="rzh-td-city">Чувашская республика</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">92</td><td class="rzh-td-name">ООО «Горница»</td><td class="rzh-td-act">Посуда для дома</td><td class="rzh-td-city">Краснодарский край, г. Армавир</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К13</button></td></tr>
+        <tr><td class="rzh-td-num">93</td><td class="rzh-td-name">Панькова Н.С.</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Республика Крым, г. Севастополь</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А8</button></td></tr>
+        <tr><td class="rzh-td-num">94</td><td class="rzh-td-name">Переверзева Вера Дмитриевна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Курск</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">95</td><td class="rzh-td-name">Петр Чеботарёв</td><td class="rzh-td-act">Продукты пчеловодства</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К20</button></td></tr>
+        <tr><td class="rzh-td-num">96</td><td class="rzh-td-name">Петрова Алена</td><td class="rzh-td-act">Посуда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З19</button></td></tr>
+        <tr><td class="rzh-td-num">97</td><td class="rzh-td-name">Петряник Лилия Петровна</td><td class="rzh-td-act">Косметика уходовая, Крым</td><td class="rzh-td-city">Республика Крым</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">98</td><td class="rzh-td-name">Пискарев Дмитрий</td><td class="rzh-td-act">Продукты пчеловодства, мед</td><td class="rzh-td-city">Краснодарский край</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З13, И7</button></td></tr>
+        <tr><td class="rzh-td-num">99</td><td class="rzh-td-name">Поцелуева Любовь Вячеславна</td><td class="rzh-td-act">Изделия из натуральных камней</td><td class="rzh-td-city">Ростовская область, г. Аксай</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д3–Д5</button></td></tr>
+        <tr><td class="rzh-td-num">100</td><td class="rzh-td-name">Проскура Светлана</td><td class="rzh-td-act">Женское нижнее белье</td><td class="rzh-td-city">Московская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З10–З12</button></td></tr>
+        <tr><td class="rzh-td-num">101</td><td class="rzh-td-name">Прохорова Евгения Игоревна/Башкирский мед</td><td class="rzh-td-act">Продукты пчеловодства, мед</td><td class="rzh-td-city">Краснодарский край, Мостовской район</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">102</td><td class="rzh-td-name">Рetitte the nails</td><td class="rzh-td-act">Косметика / ногтевой сервис</td><td class="rzh-td-city">Брянск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В11/1</button></td></tr>
+        <tr><td class="rzh-td-num">103</td><td class="rzh-td-name">Рамзаев Николай Сергеевич</td><td class="rzh-td-act">Мед, варенье</td><td class="rzh-td-city">Краснодар</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К16</button></td></tr>
+        <tr><td class="rzh-td-num">104</td><td class="rzh-td-name">Решетникова И.В.</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д13</button></td></tr>
+        <tr><td class="rzh-td-num">105</td><td class="rzh-td-name">Романникова Светлана Георгиевна</td><td class="rzh-td-act">Украшения из натуральных камней</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д8</button></td></tr>
+        <tr><td class="rzh-td-num">106</td><td class="rzh-td-name">Ромашова Виктория Геннадьевна</td><td class="rzh-td-act">Мастерская Казачка. Ручное вязание из шерсти и пуха, вышивка</td><td class="rzh-td-city">Волгоградская область, г. Урюпинск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К5</button></td></tr>
+        <tr><td class="rzh-td-num">107</td><td class="rzh-td-name">Русский Мороз/ Мороз Владимир Владимирович</td><td class="rzh-td-act">Иконы ручной работы</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д15</button></td></tr>
+        <tr><td class="rzh-td-num">108</td><td class="rzh-td-name">Русу Снежана Валерьевна</td><td class="rzh-td-act">Колбасные изделия</td><td class="rzh-td-city">Липецкая область, г. Грязи</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">109</td><td class="rzh-td-name">Садулаева Марет Рахмановна</td><td class="rzh-td-act">Мужская одежда</td><td class="rzh-td-city">Чеченская Республика</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И20</button></td></tr>
+        <tr><td class="rzh-td-num">110</td><td class="rzh-td-name">Самарская Екатерина/Ювелирная лавка</td><td class="rzh-td-act">Ювелирные изделия</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д1</button></td></tr>
+        <tr><td class="rzh-td-num">111</td><td class="rzh-td-name">Сафина Зайтуна Фоатовна</td><td class="rzh-td-act">Женская одежда, сумки</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й5</button></td></tr>
+        <tr><td class="rzh-td-num">112</td><td class="rzh-td-name">Светлый Лик</td><td class="rzh-td-act">Ювелирные изделия</td><td class="rzh-td-city">Республика Крым, г. Севастополь</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Д2</button></td></tr>
+        <tr><td class="rzh-td-num">113</td><td class="rzh-td-name">Свечникова Наталья Михайловна</td><td class="rzh-td-act">Женская одежда, монгольский трикотаж</td><td class="rzh-td-city">Московская область, г. Балашиха</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И13–И17</button></td></tr>
+        <tr><td class="rzh-td-num">114</td><td class="rzh-td-name">Северная Осетия-Алания / Багаева Маргарита</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Республика Северная Осетия-Алания</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К4</button></td></tr>
+        <tr><td class="rzh-td-num">115</td><td class="rzh-td-name">Сербский сувенир</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Сербия</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А10, Б1</button></td></tr>
+        <tr><td class="rzh-td-num">116</td><td class="rzh-td-name">Сибирские кедры</td><td class="rzh-td-act">Лечебные мази</td><td class="rzh-td-city">Екатеринбург</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж8</button></td></tr>
+        <tr><td class="rzh-td-num">117</td><td class="rzh-td-name">Ситников Руслан Иванович</td><td class="rzh-td-act">Дубленки</td><td class="rzh-td-city">Воронежская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">К17</button></td></tr>
+        <tr><td class="rzh-td-num">118</td><td class="rzh-td-name">Скачкова Светлана Николаевна</td><td class="rzh-td-act">Женские сумки и шапки</td><td class="rzh-td-city">Ростовская область, г. Таганрог</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В15</button></td></tr>
+        <tr><td class="rzh-td-num">119</td><td class="rzh-td-name">Сукач Виктор</td><td class="rzh-td-act">Грибы, ягоды</td><td class="rzh-td-city">Архангельск</td><td class="rzh-td-stand"><span class="rzh-stand-wrap"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З8</button><span class="rzh-stand-tag">улица</span></span></td></tr>
+        <tr><td class="rzh-td-num">120</td><td class="rzh-td-name">ТААРУГА/ИП Евремова Т.Р.</td><td class="rzh-td-act">Производство одежды в фольклорном стиле</td><td class="rzh-td-city">Екатеринбург</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й4–Й6</button></td></tr>
+        <tr><td class="rzh-td-num">121</td><td class="rzh-td-name">Тайга/Иванова Ирина</td><td class="rzh-td-act">Кедровые орехи, грибы</td><td class="rzh-td-city">Краснодарский край</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">122</td><td class="rzh-td-name">Татаринцев Валерий Валерьвич</td><td class="rzh-td-act">Грибы</td><td class="rzh-td-city">Тамбовская область</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">123</td><td class="rzh-td-name">Тимофеева Ирина Владиславовна</td><td class="rzh-td-act">Текстиль для дома</td><td class="rzh-td-city">Чувашская Республика</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">124</td><td class="rzh-td-name">Товары Греции и Афона/ Петрова Ольга</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Самарская область, г. Тольятти</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж6, К24</button></td></tr>
+        <tr><td class="rzh-td-num">125</td><td class="rzh-td-name">Товары для верующих</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Республика Чувашия, с. Порецкое</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">А16</button></td></tr>
+        <tr><td class="rzh-td-num">126</td><td class="rzh-td-name">Товары для верующих из Мурома</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Владимирская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б7</button></td></tr>
+        <tr><td class="rzh-td-num">127</td><td class="rzh-td-name">Товары для души</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Омская область, г. Тара</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Г6</button></td></tr>
+        <tr><td class="rzh-td-num">128</td><td class="rzh-td-name">Товары для здоровья</td><td class="rzh-td-act">Настойки, мази, лекарственные сборы</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Ж12</button></td></tr>
+        <tr><td class="rzh-td-num">129</td><td class="rzh-td-name">Товары из Крыма/ Игнатович Людмила</td><td class="rzh-td-act">Товары для верующих, чаи, свечи</td><td class="rzh-td-city">Республика Крым</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И2, Д12</button></td></tr>
+        <tr><td class="rzh-td-num">130</td><td class="rzh-td-name">Торговый Дом «Империал»</td><td class="rzh-td-act">Женская верхняя одежда</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й14–Й16</button></td></tr>
+        <tr><td class="rzh-td-num">131</td><td class="rzh-td-name">Трубицын Василий/ Истоки Камы</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Удмуртия, Ярский район, с. Сада</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З2</button></td></tr>
+        <tr><td class="rzh-td-num">132</td><td class="rzh-td-name">Удонова Ирина</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Мордовия, г. Саранск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б3</button></td></tr>
+        <tr><td class="rzh-td-num">133</td><td class="rzh-td-name">Ускова Елена</td><td class="rzh-td-act">Женская верхняя одежда</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й19</button></td></tr>
+        <tr><td class="rzh-td-num">134</td><td class="rzh-td-name">Финские куртки/ Ускова Наталья Александровна</td><td class="rzh-td-act">Верхняя женская одежда</td><td class="rzh-td-city">Ярославская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З26–З28</button></td></tr>
+        <tr><td class="rzh-td-num">135</td><td class="rzh-td-name">Фомина М. А.</td><td class="rzh-td-act">Украшения и аксессуары</td><td class="rzh-td-city">Ростовская область, г. Таганрог</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Г14</button></td></tr>
+        <tr><td class="rzh-td-num">136</td><td class="rzh-td-name">Фонд Старца Паисия</td><td class="rzh-td-act">Товары для верующих, книги</td><td class="rzh-td-city">Ставропольский край</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">В7–В9, Г10, Г8</button></td></tr>
+        <tr><td class="rzh-td-num">137</td><td class="rzh-td-name">Хисматулин Эдуард</td><td class="rzh-td-act">Ножеточка</td><td class="rzh-td-city">Волгоград</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З4</button></td></tr>
+        <tr><td class="rzh-td-num">138</td><td class="rzh-td-name">Хопаева Фатима</td><td class="rzh-td-act">Турецкая обувь</td><td class="rzh-td-city">Карачаево-Черкесская Республика, г. Карачаевск</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З21</button></td></tr>
+        <tr><td class="rzh-td-num">139</td><td class="rzh-td-name">Целительная продукция Крыма, Алтая, Екатеринбурга</td><td class="rzh-td-act">Товары для верующих</td><td class="rzh-td-city">Омская область</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Б11</button></td></tr>
+        <tr><td class="rzh-td-num">140</td><td class="rzh-td-name">Череповская Татьяна</td><td class="rzh-td-act">Колбасные изделия</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><span class="rzh-stand rzh-stand--street">Улица</span></td></tr>
+        <tr><td class="rzh-td-num">141</td><td class="rzh-td-name">Чернецкая Елена</td><td class="rzh-td-act">Игрушки ручной работы, интерьерный дизайн</td><td class="rzh-td-city">Ростов-на-Дону</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">И22</button></td></tr>
+        <tr><td class="rzh-td-num">142</td><td class="rzh-td-name">Черняева Татьяна Владимировна</td><td class="rzh-td-act">Женская одежда</td><td class="rzh-td-city">Рязань</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">Й24, К28</button></td></tr>
+        <tr><td class="rzh-td-num">143</td><td class="rzh-td-name">Штефан Сергей</td><td class="rzh-td-act">Женское нижнее белье</td><td class="rzh-td-city">Москва</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З23–З25</button></td></tr>
+        <tr><td class="rzh-td-num">144</td><td class="rzh-td-name">Яковлев А.С.</td><td class="rzh-td-act">Товары для верующих, настойки</td><td class="rzh-td-city">Республика Беларусь</td><td class="rzh-td-stand"><button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">З15</button></td></tr>
+      </tbody>
+    </table>
+    <div class="rzh-empty rzh-hidden" id="rzh-empty">
+      <b>По вашему запросу ничего не найдено</b>
+      <p>Попробуйте сократить запрос, проверить написание или сбросить выбранные фильтры.</p>
+      <button type="button" class="rzh-btn rzh-btn--red" id="rzh-empty-reset">Сбросить поиск и фильтры</button>
+    </div>
+  </div>
+  <p class="rzh-dir-note">Список участников обновляется по мере комплектования экспозиции. Расположение стендов можно уточнить на стойке оргкомитета у входа в павильон.</p>
+
+  <!-- 4. Схема павильона -->
+  <div role="region" class="rzh-section" id="skhema" aria-labelledby="rzh-plan-title">
+    <p class="rzh-eyebrow">Навигация по залу</p>
+    <h2 class="rzh-h2" id="rzh-plan-title">Схема павильона</h2>
+    <p style="margin-top:12px;max-width:44em;color:var(--muted)">Стенды в павильоне расположены рядами <b>А–К</b>. Вдоль рядов указаны тематические зоны, «Оргкомитет», «Сцена», «Зона мастер-классов» и «Батутный городок». Пометка <b>«Улица»</b> означает уличную торговлю у входа в павильон.</p>
+    <div class="rzh-plan-card">
+      <a class="rzh-plan-link" href="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027.webp" data-rzh-open-plan aria-label="Увеличить схему павильона">
+        <img src="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027-1000.webp" srcset="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027-1000.webp 1000w, https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027.webp 2000w" sizes="(max-width:767px) 94vw, 1260px" alt="Схема расположения стендов на Рождественской ярмарке 2027, ряды А–К" width="1000" height="625" loading="lazy">
+      </a>
+      <div class="rzh-plan-bar">
+        <div class="rzh-plan-legend">
+          <span><i class="rzh-plan-dot rzh-plan-dot--pav" aria-hidden="true"></i>Стенд в павильоне (нажмите номер в списке, чтобы открыть схему)</span>
+          <span><i class="rzh-plan-dot rzh-plan-dot--str" aria-hidden="true"></i>Уличная площадка у входа</span>
+        </div>
+        <div class="rzh-plan-actions">
+          <button type="button" class="rzh-btn rzh-btn--red" data-rzh-open-plan>Увеличить схему</button>
+          <a class="rzh-plan-ext" href="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027.webp" target="_blank" rel="noopener">Открыть в полном размере ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <dialog class="rzh-lightbox" id="rzh-plan-lightbox" aria-label="Схема павильона Рождественской ярмарки 2027">
+      <div class="rzh-lightbox-stage">
+        <img data-src="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027.webp" alt="Подробная схема расположения стендов Рождественской ярмарки 2027" width="2000" height="1250">
+      </div>
+      <div class="rzh-lightbox-bar">
+        <span>Схема павильона · Рождественская ярмарка 2027 (ряды А–К)</span>
+        <a href="https://cdn.jsdelivr.net/gh/dimrurnd-cell/rozhdestvo_rnd@506f968c665fa05a7c23c2523bd8eac246941103/img/plan-pavilion-2027.webp" target="_blank" rel="noopener">Открыть в полном размере ↗</a>
+        <button type="button" data-rzh-plan-close aria-label="Закрыть схему">×</button>
+      </div>
+    </dialog>
+  </div>
+
+  <!-- 5. Нижний блок навигации -->
+  <div role="region" class="rzh-section rzh-list-foot" aria-labelledby="rzh-foot-title">
+    <div>
+      <h3 id="rzh-foot-title">Планируете визит на ярмарку?</h3>
+      <p>13–18 января 2027 · КВЦ «ДонЭкспоцентр», пр. М. Нагибина, 30 · Вход свободный 0+</p>
+    </div>
+    <div class="rzh-list-foot-actions">
+      <a class="rzh-btn rzh-btn--red" href="/ru/events/rozhdestvo/">← На главную ярмарки</a>
+      <a class="rzh-btn rzh-btn--line" href="/ru/events/rozhdestvo/#kak-dobratsya">Как добраться</a>
+      <a class="rzh-btn rzh-btn--line" href="/ru/events/rozhdestvo/#uchastnikam">Стать участником</a>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var root = document.getElementById('rzh-list');
+  if (!root) return;
+  var DATA = [{"name":"GALLATO","city":"Москва","stand":"Й12","activity":"Сумки","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"08-012-00-й12"},{"name":"Абдуллаев Сулейман Абдулович","city":"Республика Дагестан","stand":"З5, улица","activity":"Сладости, чай","cats":["produkty"],"street":true,"pavilion":true,"sort_stand":"06-005-00-з5, улица"},{"name":"Алтайские кисели/ Вальтер И.","city":"Алтайский край, г. Бийск","stand":"Ж14","activity":"Натуральные кисели, морсы","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"05-014-00-ж14"},{"name":"Анищенко Ольга Алексеевна","city":"Ростов-на-Дону","stand":"Д14","activity":"Гобелены","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"04-014-00-д14"},{"name":"Антонова Оксана Олеговна","city":"Ростов-на-Дону","stand":"Ж3","activity":"Кожаные сумки","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"05-003-00-ж3"},{"name":"Артемова Елена Ивановна","city":"Нижегородская область, г. Дзержинский","stand":"К8–К12","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"09-008-00-к8–к12"},{"name":"Арутюнян Нара Юрьевна","city":"Волгоград","stand":"Ж20–Ж22","activity":"Женское нижнее белье","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"05-020-00-ж20–ж22"},{"name":"Асадулина Анна Яковлевна","city":"Республика Беларусь","stand":"Улица","activity":"Кондитерские изделия","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Бекарюк Николай Владимирович","city":"Краснодар","stand":"Д18","activity":"Продукты пчеловодства","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"04-018-00-д18"},{"name":"Благодатные уголки Мордовии","city":"Мордовия","stand":"Б9, А11","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-009-00-б9, а11"},{"name":"Богомолов Максим","city":"Ростовская область","stand":"Ж5","activity":"Свечи","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"05-005-00-ж5"},{"name":"Бондарева Татьяна Александровна","city":"Краснодар","stand":"Улица","activity":"Текстиль","cats":["dom"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Брянская область, село Любожичи","city":"Брянская область","stand":"К7","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"09-007-00-к7"},{"name":"Бугаева Галина Михайловна","city":"Саратов","stand":"И10","activity":"Головные уборы, платки, палантины","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"07-010-00-и10"},{"name":"Вакин Самер","city":"Сирия","stand":"Д7","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"04-007-00-д7"},{"name":"Васильев Павел Николаевич/Ароматы тайги","city":"Москва","stand":"З14, улица","activity":"Грибы, ягоды","cats":["produkty"],"street":true,"pavilion":true,"sort_stand":"06-014-00-з14, улица"},{"name":"Васильева Светлана Сергеевна","city":"Самара","stand":"Д2/1, А17","activity":"Дубовые иконы, товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"04-002-01-д2/1, а17"},{"name":"Велес Снежана Константиновна","city":"Курск","stand":"Ж17","activity":"Греческая продукция","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"05-017-00-ж17"},{"name":"ВолгаТекс, ООО","city":"Чувашская республика, г. Чебоксары","stand":"Улица","activity":"Трикотажные изделия","cats":["odezhda"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Волгоградская область, г.Серафимович","city":"Волгоградская область","stand":"И5","activity":"Товары для верующих, мази, продукты питания","cats":["veruyushchim","produkty","zdorovye"],"street":false,"pavilion":true,"sort_stand":"07-005-00-и5"},{"name":"Волкова Мария","city":"Ростов-на-Дону","stand":"Б16","activity":"Сувениры","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"01-016-00-б16"},{"name":"Гаврилова Татьяна Евгеньевна","city":"Омск","stand":"Улица","activity":"Товары для верующих","cats":["veruyushchim"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Генералова Надежда","city":"Москва","stand":"И4–И6","activity":"Сумки","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"07-004-00-и4–и6"},{"name":"Гиржавская долина","city":"Молдова","stand":"А15","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-015-00-а15"},{"name":"Говорущенко Эдуард Александрович","city":"Ростов-на-Дону","stand":"Б12","activity":"Иконы ручной работы","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-012-00-б12"},{"name":"Гордеев А.Б.","city":"Москва","stand":"Й9, Й10","activity":"Зонты, женская одежда","cats":["odezhda","aksessuary"],"street":false,"pavilion":true,"sort_stand":"08-009-00-й9, й10"},{"name":"Грель И.О. ИП/ Дары леса","city":"Тульская область","stand":"Ж11, улица","activity":"Грибы, ягоды","cats":["produkty"],"street":true,"pavilion":true,"sort_stand":"05-011-00-ж11, улица"},{"name":"Греческий дворик/ ИП Коваленко","city":"Москва","stand":"Й7","activity":"Греческая продукция, оливки","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"08-007-00-й7"},{"name":"Гэндэнсурэн Мунхжаргал","city":"Республика Монголия","stand":"Й15","activity":"Монгольский трикотаж","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-015-00-й15"},{"name":"Давыдова Светлана","city":"Московская область","stand":"И23","activity":"Зонты ZEST, сумки","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"07-023-00-и23"},{"name":"Добромасло/Золотухин П.Ю.","city":"Ростов-на-Дону","stand":"Ж15","activity":"Сыродавленные масла","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"05-015-00-ж15"},{"name":"Желуденко Надежда","city":"Москва","stand":"З6","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-006-00-з6"},{"name":"Жемчужина Сибири","city":"Омская область","stand":"А12","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-012-00-а12"},{"name":"Жимкласс","city":"Санкт-Петербург","stand":"Й13","activity":"Товары для здоровья","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"08-013-00-й13"},{"name":"Зеничева Ольга","city":"Волгоградская область","stand":"Ж24–Ж26","activity":"Кондитерские изделия","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"05-024-00-ж24–ж26"},{"name":"Иванова-Тюрина Светлана Васильевна","city":"Московская область","stand":"Б10","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-010-00-б10"},{"name":"Иванченко Кристина Леонидовна","city":"Самара","stand":"Й8","activity":"Верхняя женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-008-00-й8"},{"name":"Иконная лавка","city":"Ивановская область, с. Преображение","stand":"А13","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-013-00-а13"},{"name":"Илющенко Игорь","city":"Молдавия","stand":"К1","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"09-001-00-к1"},{"name":"ИП Береза Богдан Александрович","city":"Москва","stand":"З20","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-020-00-з20"},{"name":"ИП Валиев Виталий Борисович","city":"Ижевск","stand":"Ж13","activity":"Орехи в шоколаде","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"05-013-00-ж13"},{"name":"ИП Паршуков Иван Вадимович","city":"Екатеринбург","stand":"И11","activity":"Сладости, орехи в шоколаде","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"07-011-00-и11"},{"name":"ИП Руфуллаева Надежда","city":"Ростов-на-Дону","stand":"Д16","activity":"Косметика Avon","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"04-016-00-д16"},{"name":"ИП Черкасов Данила Степанович⁠","city":"Астрахань","stand":"Й20–К21","activity":"Косметика, парфюмерия, очки","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"08-020-00-й20–к21"},{"name":"ИП Щербина Константин Владимирович","city":"Москва","stand":"И27","activity":"Трикотаж","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"07-027-00-и27"},{"name":"Казакова Анна Борисовна","city":"Нижний Новгород","stand":"Й2","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"08-002-00-й2"},{"name":"Казанские традиции","city":"Казань","stand":"И1","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"07-001-00-и1"},{"name":"Ковалева Анна","city":"Курск","stand":"Улица","activity":"Женская одежда","cats":["odezhda"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Ковалева Ольга Александровна","city":"Москва","stand":"Й11","activity":"Нижнее женское белье","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-011-00-й11"},{"name":"Комбинат Оренбургских пуховых платков","city":"Оренбургская область, с. Нежинка","stand":"Й18–К19","activity":"Пуховые изделия","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-018-00-й18–к19"},{"name":"Комов Иван","city":"Краснодар","stand":"К11","activity":"Деликатесы из дичи","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"09-011-00-к11"},{"name":"Коновалова Елена Григорьевна","city":"Республика Крым, г. Симферополь","stand":"Б6","activity":"Бижутерия, ювелирные изделия","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"01-006-00-б6"},{"name":"Королева Татьяна Анатольевна⁠","city":"Краснодар","stand":"Улица","activity":"Колбасная продукция","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Косова Анастасия","city":"Ростов-на-Дону","stand":"Д19","activity":"Атоми","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"04-019-00-д19"},{"name":"Косынкин Сергей Владимирович","city":"Москва","stand":"А6","activity":"Производство деревянных игрушек, сувениров, керамика","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"00-006-00-а6"},{"name":"Кощавцев Денис Васильевич","city":"Московская область","stand":"Ж7","activity":"Оптика","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"05-007-00-ж7"},{"name":"Красноярский край, г.Енисейск","city":"Красноярский край","stand":"Б8, Г2, улица","activity":"Товары для верующих","cats":["veruyushchim"],"street":true,"pavilion":true,"sort_stand":"01-008-00-б8, г2, улица"},{"name":"Крикунов Николай","city":"Ростовская область, г. Новошахтинск","stand":"Улица","activity":"Сыры и халва","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Кубань. Тимошевск. Экопродукция","city":"Краснодар","stand":"В3–В5","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"02-003-00-в3–в5"},{"name":"Кузина Светлана Николаевна","city":"Москва","stand":"З9","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-009-00-з9"},{"name":"Кузнецова Ирина","city":"Нижегородская область, с. Дивеево","stand":"Ж1","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"05-001-00-ж1"},{"name":"Кузнецова Татьяна Николаевна","city":"Ульяновск","stand":"Улица","activity":"Рыба","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Кулаго Ольга Валерьевна","city":"Волгоград","stand":"З3","activity":"Товары для здоровья","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"06-003-00-з3"},{"name":"Курилов Петр Валерьевич","city":"Ростовская область","stand":"А4–А5, Ж2–З1","activity":"Свечи","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-004-00-а4–а5, ж2–з1"},{"name":"Лавка здоровья","city":"Москва","stand":"Ж9","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"05-009-00-ж9"},{"name":"Лакомкина Ольга Владимировна","city":"Ивановская область","stand":"Б2","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-002-00-б2"},{"name":"Лащенова Александра","city":"Волгоград","stand":"Д8/1","activity":"Ювелирные изделия","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-008-01-д8/1"},{"name":"Лесакова Людмила Ивановна","city":"Владимирская область","stand":"А14","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-014-00-а14"},{"name":"Лобода Алина Ивановна","city":"Москва","stand":"Ж16","activity":"Лечебные настойки, бальзамы","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"05-016-00-ж16"},{"name":"Луганск, с.Хорошее. Травяные настойки","city":"ЛНР, г. Луганск","stand":"К2","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"09-002-00-к2"},{"name":"Лукич Наталья Анатольевна","city":"Московская область","stand":"Ж28","activity":"Текстиль для дома","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"05-028-00-ж28"},{"name":"Лумбоцыренова Булгун Максимовна","city":"Бурятия","stand":"З17","activity":"Монгольский трикотаж","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-017-00-з17"},{"name":"Лысенко Ирина Валентиновна, ИП","city":"Чебоксары","stand":"З22–И19","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-022-00-з22–и19"},{"name":"Марценюк Олег","city":"Краснодарский край, г. Ейск","stand":"Й1","activity":"Производство передвижных звонниц","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"08-001-00-й1"},{"name":"Мастерская ЗаСТОЛье / Ольховатова Любовь","city":"Ростовская область, г. Гуково","stand":"Ж10","activity":"Товары для дома","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"05-010-00-ж10"},{"name":"Матушккины подарки","city":"Ульяновская область, пос. Красный Гуляй","stand":"А7","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-007-00-а7"},{"name":"Мирошникова Светлана Александровна","city":"Саратов","stand":"И16–И18","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"07-016-00-и16–и18"},{"name":"Михальченко Евгений","city":"Ростов-на-Дону","stand":"Д6","activity":"Бижутерия","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-006-00-д6"},{"name":"Михеева Надежда Кимовна","city":"Ростов-на-Дону","stand":"В11","activity":"Украшения ручной работы","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"02-011-00-в11"},{"name":"Моисеева Елена","city":"Краснодар","stand":"И8","activity":"Женское нижнее белье","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"07-008-00-и8"},{"name":"Монастырская аптека","city":"Екатеринбург","stand":"И9","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"07-009-00-и9"},{"name":"Мордовия, с.Левжа","city":"Мордовия, с. Левжа","stand":"А9","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-009-00-а9"},{"name":"Морозов Константин","city":"Пермь","stand":"К18","activity":"Орехи в шоколаде","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"09-018-00-к18"},{"name":"Мрачко Анна","city":"Москва","stand":"И12","activity":"Продукты пчеловодства, мед","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"07-012-00-и12"},{"name":"Мужецкая Наталья Михайловна","city":"Волгоградская область","stand":"К22, К25","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"09-022-00-к22, к25"},{"name":"Муром, Жеглова В.И.","city":"Владимирская область, г. Муром","stand":"В1","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"02-001-00-в1"},{"name":"Мыловарня «Традиция»","city":"Костромская область","stand":"З7","activity":"Производство натуральной косметики","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"06-007-00-з7"},{"name":"Мясников Павел Эдуардович","city":"Саратов","stand":"А3","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-003-00-а3"},{"name":"Невская оптика","city":"Санкт-Петербруг","stand":"З11","activity":"Оптика, очки","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"06-011-00-з11"},{"name":"Несмиян Лариса","city":"Москвская область","stand":"Д14/1","activity":"Верхняя женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"04-014-01-д14/1"},{"name":"Обаськина Лариса Аркадьевна","city":"Чувашская республика","stand":"Улица","activity":"Нижнее женское белье","cats":["odezhda"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"ООО «Горница»","city":"Краснодарский край, г. Армавир","stand":"К13","activity":"Посуда для дома","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"09-013-00-к13"},{"name":"Панькова Н.С.","city":"Республика Крым, г. Севастополь","stand":"А8","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-008-00-а8"},{"name":"Переверзева Вера Дмитриевна","city":"Курск","stand":"Улица","activity":"Женская одежда","cats":["odezhda"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Петр Чеботарёв","city":"Краснодар","stand":"К20","activity":"Продукты пчеловодства","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"09-020-00-к20"},{"name":"Петрова Алена","city":"Москва","stand":"З19","activity":"Посуда","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"06-019-00-з19"},{"name":"Петряник Лилия Петровна","city":"Республика Крым","stand":"Улица","activity":"Косметика уходовая, Крым","cats":["zdorovye"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Пискарев Дмитрий","city":"Краснодарский край","stand":"З13, И7","activity":"Продукты пчеловодства, мед","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"06-013-00-з13, и7"},{"name":"Поцелуева Любовь Вячеславна","city":"Ростовская область, г. Аксай","stand":"Д3–Д5","activity":"Изделия из натуральных камней","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-003-00-д3–д5"},{"name":"Проскура Светлана","city":"Московская область","stand":"З10–З12","activity":"Женское нижнее белье","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-010-00-з10–з12"},{"name":"Прохорова Евгения Игоревна/Башкирский мед","city":"Краснодарский край, Мостовской район","stand":"Улица","activity":"Продукты пчеловодства, мед","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Рetitte the nails","city":"Брянск","stand":"В11/1","activity":"Косметика / ногтевой сервис","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"02-011-01-в11/1"},{"name":"Рамзаев Николай Сергеевич","city":"Краснодар","stand":"К16","activity":"Мед, варенье","cats":["produkty"],"street":false,"pavilion":true,"sort_stand":"09-016-00-к16"},{"name":"Решетникова И.В.","city":"Москва","stand":"Д13","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"04-013-00-д13"},{"name":"Романникова Светлана Георгиевна","city":"Ростов-на-Дону","stand":"Д8","activity":"Украшения из натуральных камней","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-008-00-д8"},{"name":"Ромашова Виктория Геннадьевна","city":"Волгоградская область, г. Урюпинск","stand":"К5","activity":"Мастерская Казачка. Ручное вязание из шерсти и пуха, вышивка","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"09-005-00-к5"},{"name":"Русский Мороз/ Мороз Владимир Владимирович","city":"Ростов-на-Дону","stand":"Д15","activity":"Иконы ручной работы","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"04-015-00-д15"},{"name":"Русу Снежана Валерьевна","city":"Липецкая область, г. Грязи","stand":"Улица","activity":"Колбасные изделия","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Садулаева Марет Рахмановна","city":"Чеченская Республика","stand":"И20","activity":"Мужская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"07-020-00-и20"},{"name":"Самарская Екатерина/Ювелирная лавка","city":"Ростов-на-Дону","stand":"Д1","activity":"Ювелирные изделия","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-001-00-д1"},{"name":"Сафина Зайтуна Фоатовна","city":"Москва","stand":"Й5","activity":"Женская одежда, сумки","cats":["odezhda","aksessuary"],"street":false,"pavilion":true,"sort_stand":"08-005-00-й5"},{"name":"Светлый Лик","city":"Республика Крым, г. Севастополь","stand":"Д2","activity":"Ювелирные изделия","cats":["ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"04-002-00-д2"},{"name":"Свечникова Наталья Михайловна","city":"Московская область, г. Балашиха","stand":"И13–И17","activity":"Женская одежда, монгольский трикотаж","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"07-013-00-и13–и17"},{"name":"Северная Осетия-Алания / Багаева Маргарита","city":"Республика Северная Осетия-Алания","stand":"К4","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"09-004-00-к4"},{"name":"Сербский сувенир","city":"Сербия","stand":"А10, Б1","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-010-00-а10, б1"},{"name":"Сибирские кедры","city":"Екатеринбург","stand":"Ж8","activity":"Лечебные мази","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"05-008-00-ж8"},{"name":"Ситников Руслан Иванович","city":"Воронежская область","stand":"К17","activity":"Дубленки","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"09-017-00-к17"},{"name":"Скачкова Светлана Николаевна","city":"Ростовская область, г. Таганрог","stand":"В15","activity":"Женские сумки и шапки","cats":["aksessuary"],"street":false,"pavilion":true,"sort_stand":"02-015-00-в15"},{"name":"Сукач Виктор","city":"Архангельск","stand":"З8, улица","activity":"Грибы, ягоды","cats":["produkty"],"street":true,"pavilion":true,"sort_stand":"06-008-00-з8, улица"},{"name":"ТААРУГА/ИП Евремова Т.Р.","city":"Екатеринбург","stand":"Й4–Й6","activity":"Производство одежды в фольклорном стиле","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-004-00-й4–й6"},{"name":"Тайга/Иванова Ирина","city":"Краснодарский край","stand":"Улица","activity":"Кедровые орехи, грибы","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Татаринцев Валерий Валерьвич","city":"Тамбовская область","stand":"Улица","activity":"Грибы","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Тимофеева Ирина Владиславовна","city":"Чувашская Республика","stand":"Улица","activity":"Текстиль для дома","cats":["dom"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Товары Греции и Афона/ Петрова Ольга","city":"Самарская область, г. Тольятти","stand":"Ж6, К24","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"05-006-00-ж6, к24"},{"name":"Товары для верующих","city":"Республика Чувашия, с. Порецкое","stand":"А16","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"00-016-00-а16"},{"name":"Товары для верующих из Мурома","city":"Владимирская область","stand":"Б7","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-007-00-б7"},{"name":"Товары для души","city":"Омская область, г. Тара","stand":"Г6","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"03-006-00-г6"},{"name":"Товары для здоровья","city":"Волгоград","stand":"Ж12","activity":"Настойки, мази, лекарственные сборы","cats":["zdorovye"],"street":false,"pavilion":true,"sort_stand":"05-012-00-ж12"},{"name":"Товары из Крыма/ Игнатович Людмила","city":"Республика Крым","stand":"И2, Д12","activity":"Товары для верующих, чаи, свечи","cats":["veruyushchim","produkty"],"street":false,"pavilion":true,"sort_stand":"07-002-00-и2, д12"},{"name":"Торговый Дом «Империал»","city":"Москва","stand":"Й14–Й16","activity":"Женская верхняя одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-014-00-й14–й16"},{"name":"Трубицын Василий/ Истоки Камы","city":"Удмуртия, Ярский район, с. Сада","stand":"З2","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"06-002-00-з2"},{"name":"Удонова Ирина","city":"Мордовия, г. Саранск","stand":"Б3","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-003-00-б3"},{"name":"Ускова Елена","city":"Волгоград","stand":"Й19","activity":"Женская верхняя одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-019-00-й19"},{"name":"Финские куртки/ Ускова Наталья Александровна","city":"Ярославская область","stand":"З26–З28","activity":"Верхняя женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-026-00-з26–з28"},{"name":"Фомина М. А.","city":"Ростовская область, г. Таганрог","stand":"Г14","activity":"Украшения и аксессуары","cats":["aksessuary","ukrasheniya"],"street":false,"pavilion":true,"sort_stand":"03-014-00-г14"},{"name":"Фонд Старца Паисия","city":"Ставропольский край","stand":"В7–В9, Г10, Г8","activity":"Товары для верующих, книги","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"02-007-00-в7–в9, г10, г8"},{"name":"Хисматулин Эдуард","city":"Волгоград","stand":"З4","activity":"Ножеточка","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"06-004-00-з4"},{"name":"Хопаева Фатима","city":"Карачаево-Черкесская Республика, г. Карачаевск","stand":"З21","activity":"Турецкая обувь","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-021-00-з21"},{"name":"Целительная продукция Крыма, Алтая, Екатеринбурга","city":"Омская область","stand":"Б11","activity":"Товары для верующих","cats":["veruyushchim"],"street":false,"pavilion":true,"sort_stand":"01-011-00-б11"},{"name":"Череповская Татьяна","city":"Ростов-на-Дону","stand":"Улица","activity":"Колбасные изделия","cats":["produkty"],"street":true,"pavilion":false,"sort_stand":"99-999-99-улица"},{"name":"Чернецкая Елена","city":"Ростов-на-Дону","stand":"И22","activity":"Игрушки ручной работы, интерьерный дизайн","cats":["dom"],"street":false,"pavilion":true,"sort_stand":"07-022-00-и22"},{"name":"Черняева Татьяна Владимировна","city":"Рязань","stand":"Й24, К28","activity":"Женская одежда","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"08-024-00-й24, к28"},{"name":"Штефан Сергей","city":"Москва","stand":"З23–З25","activity":"Женское нижнее белье","cats":["odezhda"],"street":false,"pavilion":true,"sort_stand":"06-023-00-з23–з25"},{"name":"Яковлев А.С.","city":"Республика Беларусь","stand":"З15","activity":"Товары для верующих, настойки","cats":["veruyushchim","zdorovye"],"street":false,"pavilion":true,"sort_stand":"06-015-00-з15"}];
+  var TOTAL = DATA.length;
+
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var snow = root.querySelector('.rzh-snow');
+  if (snow && !reduce) {
+    for (var i = 0; i < 20; i++) {
+      var f = document.createElement('i'), s = (Math.random() * 3.5 + 1.8).toFixed(1);
+      f.style.cssText = '--x:' + (Math.random() * 100).toFixed(1) + '%;--s:' + s + 'px;--o:' + (Math.random() * .45 + .25).toFixed(2) + ';--d:' + (Math.random() * 9 + 9).toFixed(1) + 's;--w:-' + (Math.random() * 16).toFixed(1) + 's;--dx:' + (Math.random() * 50 - 25).toFixed(0) + 'px';
+      snow.appendChild(f);
+    }
+  }
+
+  var searchInput = document.getElementById('rzh-search');
+  var searchClear = document.getElementById('rzh-search-clear');
+  var chipsWrap = document.getElementById('rzh-chips');
+  var streetBtn = document.getElementById('rzh-street-toggle');
+  var sortBtns = [].slice.call(root.querySelectorAll('.rzh-sort button'));
+  var resetBtn = document.getElementById('rzh-reset');
+  var emptyReset = document.getElementById('rzh-empty-reset');
+  var countEl = document.getElementById('rzh-count');
+  var tbody = document.getElementById('rzh-tbody');
+  var tableEl = document.getElementById('rzh-table');
+  var emptyEl = document.getElementById('rzh-empty');
+
+  var state = { q: '', cat: 'all', streetOnly: false, sort: 'alpha' };
+
+  function norm(str) {
+    return String(str || '').toLowerCase().replace(/ё/g, 'е').replace(/\s+/g, ' ').trim();
+  }
+  function escHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function highlight(text, rawQuery) {
+    var q = norm(rawQuery);
+    if (!q) return escHtml(text);
+    var src = String(text);
+    var folded = src.toLowerCase().replace(/ё/g, 'е');
+    var idx = folded.indexOf(q);
+    if (idx === -1) return escHtml(src);
+    var out = '', pos = 0;
+    while (idx !== -1) {
+      out += escHtml(src.slice(pos, idx)) + '<mark>' + escHtml(src.slice(idx, idx + q.length)) + '</mark>';
+      pos = idx + q.length;
+      idx = folded.indexOf(q, pos);
+    }
+    return out + escHtml(src.slice(pos));
+  }
+
+  function renderStand(item, q) {
+    var stand = item.stand;
+    if (!item.pavilion) {
+      return '<span class="rzh-stand rzh-stand--street">' + highlight(stand, q) + '</span>';
+    }
+    if (item.street) {
+      var parts = stand.split(/,\s*/).filter(Boolean);
+      var pavParts = parts.filter(function(p) { return p.toLowerCase().indexOf('улиц') === -1; });
+      var strParts = parts.filter(function(p) { return p.toLowerCase().indexOf('улиц') !== -1; });
+      var mainPart = pavParts.length ? pavParts.join(', ') : stand;
+      var rest = strParts.length ? strParts.join(', ') : 'улица';
+      return '<span class="rzh-stand-wrap">' +
+        '<button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">' + highlight(mainPart, q) + '</button>' +
+        '<span class="rzh-stand-tag">' + highlight(rest, q) + '</span>' +
+        '</span>';
+    }
+    return '<button type="button" class="rzh-stand" data-rzh-open-plan title="Открыть схему павильона">' + highlight(stand, q) + '</button>';
+  }
+
+  function render() {
+    var q = norm(state.q);
+    var filtered = DATA.filter(function(item) {
+      if (state.cat !== 'all' && item.cats.indexOf(state.cat) === -1) return false;
+      if (state.streetOnly && !item.street) return false;
+      if (q) {
+        var hay = norm(item.name + ' ' + item.activity + ' ' + item.city + ' ' + item.stand);
+        if (hay.indexOf(q) === -1) return false;
+      }
+      return true;
+    });
+
+    if (state.sort === 'stand') {
+      filtered.sort(function(a, b) {
+        if (a.sort_stand < b.sort_stand) return -1;
+        if (a.sort_stand > b.sort_stand) return 1;
+        return a.name.localeCompare(b.name, 'ru');
+      });
+    } else {
+      filtered.sort(function(a, b) {
+        var na = norm(a.name), nb = norm(b.name);
+        return na < nb ? -1 : na > nb ? 1 : 0;
+      });
+    }
+
+    var activeFilters = Boolean(q || state.cat !== 'all' || state.streetOnly);
+    searchClear.classList.toggle('rzh-hidden', !state.q);
+    resetBtn.classList.toggle('rzh-hidden', !activeFilters);
+
+    countEl.innerHTML = 'Показано <b>' + filtered.length + '</b> из <b>' + TOTAL + '</b> участников';
+
+    if (!filtered.length) {
+      tbody.innerHTML = '';
+      tableEl.classList.add('rzh-hidden');
+      emptyEl.classList.remove('rzh-hidden');
+      return;
+    }
+
+    tableEl.classList.remove('rzh-hidden');
+    emptyEl.classList.add('rzh-hidden');
+
+    var html = '';
+    for (var i = 0; i < filtered.length; i++) {
+      var it = filtered[i];
+      html += '<tr>' +
+        '<td class="rzh-td-num">' + (i + 1) + '</td>' +
+        '<td class="rzh-td-name">' + highlight(it.name, state.q) + '</td>' +
+        '<td class="rzh-td-act">' + highlight(it.activity, state.q) + '</td>' +
+        '<td class="rzh-td-city">' + highlight(it.city, state.q) + '</td>' +
+        '<td class="rzh-td-stand">' + renderStand(it, state.q) + '</td>' +
+        '</tr>';
+    }
+    tbody.innerHTML = html;
+  }
+
+  function resetAll() {
+    state.q = '';
+    state.cat = 'all';
+    state.streetOnly = false;
+    searchInput.value = '';
+    [].forEach.call(chipsWrap.querySelectorAll('.rzh-chip'), function(b) {
+      b.classList.toggle('is-active', b.getAttribute('data-cat') === 'all');
+      b.setAttribute('aria-pressed', b.getAttribute('data-cat') === 'all' ? 'true' : 'false');
+    });
+    streetBtn.setAttribute('aria-pressed', 'false');
+    render();
+    searchInput.focus();
+  }
+
+  searchInput.addEventListener('input', function() {
+    state.q = searchInput.value;
+    render();
+  });
+  searchClear.addEventListener('click', function() {
+    state.q = '';
+    searchInput.value = '';
+    render();
+    searchInput.focus();
+  });
+  chipsWrap.addEventListener('click', function(e) {
+    var btn = e.target.closest('.rzh-chip');
+    if (!btn) return;
+    state.cat = btn.getAttribute('data-cat');
+    [].forEach.call(chipsWrap.querySelectorAll('.rzh-chip'), function(b) {
+      var active = b === btn;
+      b.classList.toggle('is-active', active);
+      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+    render();
+  });
+  streetBtn.addEventListener('click', function() {
+    state.streetOnly = !state.streetOnly;
+    streetBtn.setAttribute('aria-pressed', state.streetOnly ? 'true' : 'false');
+    render();
+  });
+  sortBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      state.sort = btn.getAttribute('data-sort');
+      sortBtns.forEach(function(b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      render();
+    });
+  });
+  resetBtn.addEventListener('click', resetAll);
+  emptyReset.addEventListener('click', resetAll);
+
+  /* лайтбокс схемы павильона */
+  var dlg = document.getElementById('rzh-plan-lightbox');
+  if (dlg) {
+    var dlgImg = dlg.querySelector('img');
+    var lastOpener = null;
+    root.addEventListener('click', function(e) {
+      var trigger = e.target.closest('[data-rzh-open-plan]');
+      if (!trigger) return;
+      if (typeof dlg.showModal !== 'function') return;
+      e.preventDefault();
+      lastOpener = trigger;
+      if (!dlgImg.src) dlgImg.src = dlgImg.getAttribute('data-src');
+      dlg.showModal();
+      var closeBtn = dlg.querySelector('[data-rzh-plan-close]');
+      if (closeBtn) closeBtn.focus();
+    });
+    var closeBtn = dlg.querySelector('[data-rzh-plan-close]');
+    if (closeBtn) closeBtn.addEventListener('click', function() { dlg.close(); });
+    dlg.addEventListener('click', function(e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', function() { if (lastOpener && lastOpener.focus) lastOpener.focus(); });
+  }
+})();
+</script>
