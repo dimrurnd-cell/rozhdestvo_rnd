@@ -87,10 +87,8 @@
 .rzh-chip-cnt{display:inline-flex;align-items:center;justify-content:center;padding:1px 7px;border-radius:999px;background:#edf3fa;color:var(--muted);font-size:12px;font-weight:700}
 .rzh-chip.is-active .rzh-chip-cnt{background:rgba(255,255,255,.22);color:#fff}
 
-.rzh-meta-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin-top:16px;padding-top:14px;border-top:1px solid #ece0bc}
-.rzh-count{font-size:14px;color:var(--muted)}
-.rzh-count b{color:var(--deep);font-weight:700}
-.rzh-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.rzh-meta-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:10px 14px;margin-top:16px;padding-top:14px;border-top:1px solid #ece0bc}
+.rzh-controls{display:flex;flex-wrap:wrap;align-items:center;gap:10px;width:100%}
 .rzh-toggle{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid #dcc072;background:#fffdf4;color:#7d4e00;font-size:13px;font-weight:700;line-height:1.2;transition:background-color .15s,border-color .15s,color .15s}
 .rzh-toggle:hover{background:var(--cream)}
 .rzh-toggle[aria-pressed="true"]{background:#8a5600;border-color:#8a5600;color:#fff}
@@ -290,7 +288,6 @@ button.rzh-stand:hover{background:var(--deep);border-color:var(--deep);color:#ff
     </div>
 
     <div class="rzh-meta-bar">
-      <div class="rzh-count" id="rzh-count" aria-live="polite">Показано <b>144</b> из <b>144</b> участников</div>
       <div class="rzh-controls">
         <button type="button" class="rzh-toggle" id="rzh-street-toggle" aria-pressed="false">
           Уличные стенды <span class="rzh-chip-cnt">22</span>
@@ -544,7 +541,6 @@ button.rzh-stand:hover{background:var(--deep);border-color:var(--deep);color:#ff
   var sortBtns = [].slice.call(root.querySelectorAll('.rzh-sort button'));
   var resetBtn = document.getElementById('rzh-reset');
   var emptyReset = document.getElementById('rzh-empty-reset');
-  var countEl = document.getElementById('rzh-count');
   var tbody = document.getElementById('rzh-tbody');
   var tableEl = document.getElementById('rzh-table');
   var emptyEl = document.getElementById('rzh-empty');
@@ -620,8 +616,6 @@ button.rzh-stand:hover{background:var(--deep);border-color:var(--deep);color:#ff
     var activeFilters = Boolean(q || state.cat !== 'all' || state.streetOnly);
     searchClear.classList.toggle('rzh-hidden', !state.q);
     resetBtn.classList.toggle('rzh-hidden', !activeFilters);
-
-    countEl.innerHTML = 'Показано <b>' + filtered.length + '</b> из <b>' + TOTAL + '</b> участников';
 
     if (!filtered.length) {
       tbody.innerHTML = '';
